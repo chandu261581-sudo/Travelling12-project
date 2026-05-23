@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelling With 12 - Contact</title>
+
+    <link rel="stylesheet" href="contact.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #f5f5f5;
+}
+
+/* Navbar */
+.navbar{
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.logo h2{
+    color: white;
+    font-size: 30px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover{
+    color:#0f4faf;
+}
+
+/* Hero Section */
+.contact-hero{
+    width: 100%;
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=1600&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-content{
+    position: relative;
+    color: white;
+    text-align: center;
+    width: 80%;
+}
+
+.hero-content h1{
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero-content p{
+    font-size: 20px;
+}
+
+/* Contact Info */
+.contact-info-section{
+    width: 90%;
+    margin: 80px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.info-card{
+    background: white;
+    padding: 35px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.info-card:hover{
+    transform: translateY(-10px);
+}
+
+.info-card i{
+    font-size: 40px;
+    color: #ffb703;
+    margin-bottom: 15px;
+}
+
+.info-card h3{
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.info-card p{
+    color: #666;
+}
+
+/* Contact Form */
+.contact-section{
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+    align-items: center;
+    padding-bottom: 80px;
+}
+
+.contact-image img{
+    width: 100%;
+    border-radius: 25px;
+    height: 600px;
+    object-fit: cover;
+}
+
+.contact-form-container{
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.contact-form-container h2{
+    margin-bottom: 30px;
+    font-size: 35px;
+    color: #222;
+}
+
+form input,
+form textarea{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+}
+
+form button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #ffb703;
+    color: white;
+    font-size: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover{
+    background: #fb8500;
+}
+
+/* Map */
+.map-section{
+    padding: 80px 20px;
+    background: white;
+    text-align: center;
+}
+
+.map-section h2{
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.map-container{
+    width: 90%;
+    margin: auto;
+}
+
+.map-container iframe{
+    width: 100%;
+    height: 450px;
+    border: none;
+    border-radius: 20px;
+}
+
+/* Social Media */
+.social-section{
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.social-section h2{
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.social-icons a{
+    width: 70px;
+    height: 70px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.social-icons a:hover{
+    transform: translateY(-10px);
+}
+
+.social-icons i{
+    font-size: 28px;
+    color: #ffb703;
+}
+
+/* Footer */
+footer{
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+footer p{
+    color: #ccc;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links{
+        gap: 15px;
+    }
+
+    .hero-content h1{
+        font-size: 42px;
+    }
+
+    .hero-content p{
+        font-size: 16px;
+    }
+
+    .contact-form-container h2,
+    .map-section h2,
+    .social-section h2{
+        font-size: 30px;
+    }
+
+    .social-icons{
+        flex-wrap: wrap;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>Travelling With 12</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="/Travelling12-main/Travelling/main.html">Home</a></li>
+            <li><a href="/Travelling12-main/Travelling/service.html">Services</a></li>
+            <li><a href="/Travelling12-main/Travelling/gallery.html">Gallery</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>We are here to help you plan your perfect journey</p>
+        </div>
+    </section>
+
+
+    <!-- Contact Information -->
+    <section class="contact-info-section">
+
+        <div class="info-card">
+            <i class="fa-solid fa-phone"></i>
+            <h3>Phone</h3>
+            <p>+91 9876543210</p>
+        </div>
+
+        <div class="info-card">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <p>travellingwith12@gmail.com</p>
+        </div>
+
+        <div class="info-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Location</h3>
+            <p>Bangalore, India</p>
+        </div>
+
+        <div class="info-card">
+            <i class="fa-solid fa-clock"></i>
+            <h3>Working Hours</h3>
+            <p>Mon - Sat | 9AM - 7PM</p>
+        </div>
+
+    </section>
+
+
+    <!-- Contact Form Section -->
+    <section class="contact-section">
+
+        <div class="contact-image">
+            <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?q=80&w=1200&auto=format&fit=crop" alt="Travel">
+        </div>
+
+
+        <div class="contact-form-container">
+
+            <h2>Send Us A Message</h2>
+
+            <form>
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <input type="number" placeholder="Phone Number">
+
+                <input type="text" placeholder="Destination">
+
+                <textarea rows="6" placeholder="Your Message"></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Google Map -->
+    <section class="map-section">
+
+        <h2>Find Us</h2>
+
+        <div class="map-container">
+            <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62228.15343134706!2d77.5946!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9d89c9b%3A0x5c0f5e26dfec66f2!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy">
+            </iframe>
+        </div>
+
+    </section>
+
+
+    <!-- Social Media -->
+    <section class="social-section">
+
+        <h2>Follow Us</h2>
+
+        <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <h3>Travelling With 12</h3>
+        <p>Explore the world with comfort and happiness.</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
